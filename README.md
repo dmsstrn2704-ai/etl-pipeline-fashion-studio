@@ -73,4 +73,4 @@ Data hasil ETL dapat dilihat di:
 [Google Sheets - Products](https://docs.google.com/spreadsheets/d/17QfZUcQw3peDny1z9W0k8FI85l24Fi16oCvMd9MGYLU)
 ## 👨‍💻 Author
 **Dimas Satria**
-- GitHub: [@dimasstr27-eng](https://github.com/dimasstr27-eng)
+- GitHub: [@dmsstrn2704-ai](https://github.com/dmsstrn2704-ai)
